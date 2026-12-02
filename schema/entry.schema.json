@@ -30,6 +30,7 @@
     "geography": { "type": "string" },
     "eventDate": { "type": "string", "format": "date" },
     "layoffsCount": { "type": ["integer", "null"], "minimum": 0 },
+    "reductionType": { "type": "string", "enum": ["natural_attrition"] },
     "status": {
       "type": "string",
       "enum": ["verified", "needs_review", "rejected"]

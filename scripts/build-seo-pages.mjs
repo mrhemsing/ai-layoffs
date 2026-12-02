@@ -396,15 +396,19 @@ ${body}
 `;
 }
 
+function eventLabel(entry) {
+  return entry.reductionType === "natural_attrition" ? "AI-linked workforce reduction" : "AI layoffs";
+}
+
 function entryCard(entry) {
   const sources = (entry.sources || [])
     .map((source) => `<li><a href="${escapeHtml(source.url)}" rel="noreferrer">${escapeHtml(source.name)}</a>${source.publishedDate ? `, ${escapeHtml(source.publishedDate)}` : ""}</li>`)
     .join("");
   return `<article class="card">
       <p class="muted"><time datetime="${escapeHtml(entry.eventDate || "")}">${escapeHtml(fmtDate(entry.eventDate))}</time></p>
-      <h2>${escapeHtml(entry.company)} AI layoff details</h2>
+      <h2>${escapeHtml(entry.company)} ${entry.reductionType === "natural_attrition" ? "AI-linked workforce reduction details" : "AI layoff details"}</h2>
       <p><span class="pill">${escapeHtml(aiLabels[entry.aiRelevance] || entry.aiRelevance || "Unclassified")}</span><span class="pill">${escapeHtml(entry.sourceQuality || "Unknown source quality")}</span></p>
-      <p><strong>Reported layoffs:</strong> ${fmtLayoffsHtml(entry.layoffsCount)}</p>
+      <p><strong>${entry.reductionType === "natural_attrition" ? "Planned positions reduced through attrition (approx.):" : "Reported layoffs:"}</strong> ${fmtLayoffsHtml(entry.layoffsCount)}</p>
       <p><strong>Industry:</strong> ${escapeHtml(entry.industry || "Unknown")} &middot; <strong>Geography:</strong> ${escapeHtml(entry.geography || "Unknown")}</p>
       <p>${escapeHtml(entry.summary || "")}</p>
       <div class="quote">${escapeHtml(entry.evidenceQuote || "No evidence quote recorded.")}</div>
@@ -419,7 +423,7 @@ function articleSchema(entry, canonicalPath) {
   return {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: `${entry.company} AI layoffs`,
+    headline: `${entry.company} ${eventLabel(entry)}`,
     description: entry.summary || `${entry.company} AI layoffs entry in the Replaced by AI tracker.`,
     datePublished: entry.eventDate || undefined,
     dateModified: entry.updatedAt || entry.createdAt || entry.eventDate || undefined,
@@ -440,7 +444,7 @@ function articleSchema(entry, canonicalPath) {
 function entryList(items) {
   return `<ul class="source-list">
           ${items
-            .map((entry) => `<li><a href="/company/${slugify(entry.company)}/">${escapeHtml(entry.company)} AI layoffs</a> - <time datetime="${escapeHtml(entry.eventDate || "")}">${escapeHtml(fmtDate(entry.eventDate))}</time>${entry.layoffsCount == null ? "" : `, ${escapeHtml(fmtNumber(entry.layoffsCount))} reported jobs impacted`}</li>`)
+            .map((entry) => `<li><a href="/company/${slugify(entry.company)}/">${escapeHtml(entry.company)} ${eventLabel(entry)}</a> - <time datetime="${escapeHtml(entry.eventDate || "")}">${escapeHtml(fmtDate(entry.eventDate))}</time>${entry.layoffsCount == null ? "" : `, ${escapeHtml(fmtNumber(entry.layoffsCount))} reported jobs impacted`}</li>`)
             .join("\n          ")}
         </ul>`;
 }
@@ -454,7 +458,7 @@ function itemListSchema(items, canonicalPath) {
     itemListElement: items.map((entry, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      name: `${entry.company} AI layoffs`,
+      name: `${entry.company} ${eventLabel(entry)}`,
       url: `${siteUrl}/company/${slugify(entry.company)}/`,
     })),
   };
@@ -466,7 +470,7 @@ function homepageEntryRows(items) {
     return `          <tr data-entry-id="${escapeHtml(entry.id || "")}" aria-expanded="false" aria-controls="details-${escapeHtml(entry.id || "")}" tabindex="0">
             <td><span class="company-line"><b><a href="/company/${slugify(entry.company)}/">${escapeHtml(entry.company)}</a></b></span><br><span class="muted"><span class="desktop-date">${escapeHtml(entry.geography || "Unknown")}</span><span class="mobile-date">${escapeHtml(fmtGeography(entry.geography))}</span></span></td>
             <td>${source ? `<a class="date-link" href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer"><span class="desktop-date">${escapeHtml(fmtDate(entry.eventDate))}</span><span class="mobile-date">${escapeHtml(fmtDateCompact(entry.eventDate))}</span></a>` : `<span class="desktop-date">${escapeHtml(fmtDate(entry.eventDate))}</span><span class="mobile-date">${escapeHtml(fmtDateCompact(entry.eventDate))}</span>`}</td>
-            <td>${fmtLayoffsHtml(entry.layoffsCount)}</td>
+            <td>${fmtLayoffsHtml(entry.layoffsCount)}${entry.reductionType === "natural_attrition" ? '<br><span class="muted">Planned attrition</span>' : ""}</td>
             <td>${escapeHtml(entry.industry || "Unknown")}</td>
             <td><span class="pill ${escapeHtml(entry.aiRelevance || "")}">${escapeHtml(aiLabels[entry.aiRelevance] || entry.aiRelevance || "Unclassified")}</span></td>
           </tr>`;
@@ -746,7 +750,9 @@ function buildClientScript() {
 
       function renderDetailPanel(entry) {
         const source = (entry.sources && entry.sources[0]) || null;
-        const whyIncluded = entry.aiRelevance === 'explicit_ai_cited'
+        const whyIncluded = entry.reductionType === 'natural_attrition'
+          ? 'Included because the company explicitly links AI to a planned workforce reduction through natural attrition and unfilled vacancies, not forced layoffs.'
+          : entry.aiRelevance === 'explicit_ai_cited'
           ? 'Included because the source explicitly ties the layoffs to AI.'
           : entry.aiRelevance === 'automation_efficiency_cited'
             ? 'Included because the source ties the cuts to automation or AI-driven efficiency.'
@@ -797,7 +803,7 @@ function buildClientScript() {
           tr.innerHTML = \`
             <td><span class="company-line"><b><a href="/company/\${companySlug(entry.company)}/">\${entry.company}</a></b></span><br><span class="muted"><span class="desktop-date">\${entry.geography || 'Unknown'}</span><span class="mobile-date">\${fmtGeography(entry.geography)}</span></span></td>
             <td>\${source ? \`<a class="date-link" href="\${source.url}" target="_blank" rel="noreferrer"><span class="desktop-date">\${fmtDate(entry.eventDate)}</span><span class="mobile-date">\${fmtDateShort(entry.eventDate)}</span></a>\` : \`<span class="desktop-date">\${fmtDate(entry.eventDate)}</span><span class="mobile-date">\${fmtDateShort(entry.eventDate)}</span>\`}</td>
-            <td>\${fmtLayoffs(entry.layoffsCount)}</td>
+            <td>\${fmtLayoffs(entry.layoffsCount)}\${entry.reductionType === "natural_attrition" ? '<br><span class="muted">Planned attrition</span>' : ""}</td>
             <td>\${entry.industry || 'Unknown'}</td>
             <td><span class="pill \${entry.aiRelevance}">\${fmtAiRelevance(entry.aiRelevance)}</span></td>
           \`;
@@ -1042,7 +1048,7 @@ async function writeCsvExport() {
   const dir = path.join(root, "data", "export");
   await mkdir(dir, { recursive: true });
   const rows = [
-    ["company", "eventDate", "layoffsCount", "industry", "geography", "aiRelevance", "status", "sourceQuality", "primary source URL"],
+    ["company", "eventDate", "layoffsCount", "industry", "geography", "aiRelevance", "status", "sourceQuality", "primary source URL", "reductionType"],
     ...entries
       .slice()
       .sort((a, b) => String(b.eventDate || "").localeCompare(String(a.eventDate || "")))
@@ -1056,6 +1062,7 @@ async function writeCsvExport() {
         entry.status,
         entry.sourceQuality,
         entry.sources?.[0]?.url || "",
+        entry.reductionType || "",
       ]),
   ];
   const csv = `${rows.map((row) => row.map(csvEscape).join(",")).join("\n")}\n`;
@@ -1069,8 +1076,8 @@ async function writeFeed() {
     .slice(0, Math.min(20, entries.length));
   const items = recent.map((entry) => {
     const url = `${siteUrl}/company/${slugify(entry.company)}/`;
-    const title = `${entry.company} AI layoffs, ${fmtDate(entry.eventDate)}`;
-    const description = `${entry.company}: ${fmtLayoffs(entry.layoffsCount)} layoffs. ${aiLabels[entry.aiRelevance] || fmtAiRelevanceShort(entry.aiRelevance)}. ${entry.summary || ""}`;
+    const title = `${entry.company} ${eventLabel(entry)}, ${fmtDate(entry.eventDate)}`;
+    const description = `${entry.company}: ${fmtLayoffs(entry.layoffsCount)} ${entry.reductionType === "natural_attrition" ? "planned positions reduced through attrition (approx.)" : "layoffs"}. ${aiLabels[entry.aiRelevance] || fmtAiRelevanceShort(entry.aiRelevance)}. ${entry.summary || ""}`;
     return `    <item>
       <title>${xmlEscape(title)}</title>
       <link>${xmlEscape(url)}</link>
@@ -1154,13 +1161,14 @@ for (const [slug, companyEntries] of companyGroups.entries()) {
     relatedIndustry.length ? `<h3>Other ${escapeHtml(companyEntries[0].industry || "industry")} AI layoffs</h3>${entryList(relatedIndustry)}` : "",
     relatedYear.length ? `<h3>Other AI layoffs from ${escapeHtml(String(companyEntries[0].eventDate || "").slice(0, 4))}</h3>${entryList(relatedYear)}` : "",
   ].filter(Boolean).join("\n        ");
-  const title = `${company} AI layoffs - AI Layoff Tracker with Receipts`;
-  const description = `${company} AI layoffs page in the Replaced by AI layoff tracker, with sourced receipts, dates, AI relevance labels, and reported job impact.`;
+  const companyEventLabel = companyEntries.every((entry) => entry.reductionType === "natural_attrition") ? "AI-linked workforce reduction" : "AI layoffs";
+  const title = `${company} ${companyEventLabel} - AI Layoff Tracker with Receipts`;
+  const description = `${company} ${companyEventLabel} page in the Replaced by AI layoff tracker, with sourced receipts, dates, AI relevance labels, and reported job impact.`;
   const body = `    <main>
       <p class="muted">AI layoff tracker company page</p>
-      <h1>${escapeHtml(company)} AI layoffs</h1>
+      <h1>${escapeHtml(company)} ${companyEventLabel}</h1>
       <p class="muted">Last updated <time datetime="${escapeHtml(maxUpdatedAt(companyEntries))}">${escapeHtml(fmtDate(maxUpdatedAt(companyEntries)))}</time></p>
-      <p class="muted">${escapeHtml(companyEntries.length)} sourced AI layoff event${companyEntries.length === 1 ? "" : "s"}${total ? ` · ${escapeHtml(fmtNumber(total))} reported jobs impacted` : ""}</p>
+      <p class="muted">${escapeHtml(companyEntries.length)} sourced ${companyEventLabel === "AI layoffs" ? "AI layoff" : "workforce reduction"} event${companyEntries.length === 1 ? "" : "s"}${total ? ` · ${escapeHtml(fmtNumber(total))} reported jobs impacted` : ""}</p>
       ${companyEntries.map(entryCard).join("\n")}
       <section class="card">
         <h2>Related AI layoffs</h2>
@@ -1206,7 +1214,7 @@ const companyListBody = `    <main>
         <ul class="source-list">
           ${[...companyGroups.entries()]
             .sort((a, b) => a[1][0].company.localeCompare(b[1][0].company))
-            .map(([slug, companyEntries]) => `<li><a href="/company/${slug}/">${escapeHtml(companyEntries[0].company)} AI layoffs</a></li>`)
+            .map(([slug, companyEntries]) => `<li><a href="/company/${slug}/">${escapeHtml(companyEntries[0].company)} ${eventLabel(companyEntries[0])}</a></li>`)
             .join("\n          ")}
         </ul>
       </section>

@@ -1,5 +1,36 @@
 [
     {
+        "id": "asr-nederland-2026-12-01",
+        "company": "ASR Nederland",
+        "industry": "Finance",
+        "geography": "Netherlands",
+        "eventDate": "2026-12-01",
+        "layoffsCount": 1000,
+        "reductionType": "natural_attrition",
+        "status": "verified",
+        "aiRelevance": "explicit_ai_cited",
+        "sourceQuality": "primary",
+        "summary": "ASR Nederland expects about 1,000 fewer positions, roughly 15% of its workforce, over the 2027–2029 plan period through natural attrition and vacancies not being refilled—not about 1,000 forced terminations. The insurer directly links wider AI and new-technology adoption to higher productivity and a smaller workforce, alongside approximately €250 million of technology investment through 2029. Dow Jones reports that ASR expects to hire about 1,000 replacements for about 2,000 departing employees. This is a company-stated planned net workforce reduction, not completed layoffs.",
+        "evidenceQuote": "Together, we expect these developments to lead to a decline in our workforce of circa 15% over the next three years.",
+        "notes": "December 1, 2026 is the Capital Markets Day announcement date; the strategy covers 2027–2029. ASR’s official release explicitly connects wider AI and new technology with greater employee efficiency and productivity, and combines this with natural attrition to project a circa 15% workforce decline. The approximately 1,000-position estimate is supported by Dow Jones reporting of 2,000 expected departures and 1,000 replacement hires; it is not a disclosed count of involuntary dismissals. The legacy layoffsCount field stores the approximate planned net position reduction for the tracker’s jobs-impacted total, not forced terminations or completed AI replacements. The primary release states the percentage but not a 6,600-FTE denominator, so no independently verified FTE base is asserted here. Sources reviewed: the full official ASR release and the ASR section of Dow Jones’s briefing syndicated by Morningstar; no claim is made to have read a separate Wall Street Journal article.",
+        "sources": [
+            {
+                "name": "ASR: Evolution+ strategy and ambitions for 2027–2029",
+                "url": "https://www.asrnl.com/news-and-press/press/asr-presents-evolution-strategy",
+                "type": "primary",
+                "publishedDate": "2026-12-01"
+            },
+            {
+                "name": "Dow Jones via Morningstar: ASR sees AI helping shrink workforce by 15% (European Midday Briefing)",
+                "url": "https://www.morningstar.com/news/dow-jones/202612011624/european-midday-briefing-shares-gain-amid-broad-market-optimism",
+                "type": "reputable_reporting",
+                "publishedDate": "2026-12-01"
+            }
+        ],
+        "createdAt": "2026-12-02T18:40:07.537Z",
+        "updatedAt": "2026-12-02T18:40:07.537Z"
+    },
+    {
         "id": "swiggy-instamart-2026-11-27",
         "company": "Swiggy (Instamart)",
         "industry": "Technology",
