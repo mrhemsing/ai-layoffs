@@ -1,5 +1,41 @@
 [
     {
+        "id": "business-insider-2026-12-02",
+        "company": "Business Insider",
+        "industry": "Media",
+        "geography": "US, UK",
+        "eventDate": "2026-12-02",
+        "layoffsCount": null,
+        "status": "verified",
+        "aiRelevance": "explicit_ai_cited",
+        "sourceQuality": "primary",
+        "summary": "Business Insider announced a restructuring affecting approximately 25% of staff, according to Reuters; the exact headcount was not disclosed. CEO Christian Baesler explicitly cited less dependable search and social referral traffic and AI answering users’ questions directly as reasons the publisher’s reach-based business model must change. The smaller organization is pivoting toward specialized journalist-led franchises and premium subscriptions. This is company-stated AI-related business-model pressure, not a claim that AI directly replaced the affected employees.",
+        "evidenceQuote": "Search and social platforms send less reliable traffic, and AI answers more and more questions directly.",
+        "notes": "December 2, 2026 is the announcement and reporting date. Reuters’ approximately 25% figure was verified in its Business Day syndication. Baesler’s follow-up memo was read on Business Insider’s own press-room page, establishing primary company attribution for the AI-related traffic and business-model rationale. Talking Biz News reproduces the initial memo saying departing colleagues had been notified, Guild-represented staff were affected, and proposed UK changes were subject to a separate process. The published memos do not supply an exact headcount; layoffsCount remains null and this case adds no estimated jobs to aggregate totals. Do not calculate 25% using an earlier newsroom size or treat this percentage as an AI-only replacement count. This December restructuring is separate from earlier reductions. The memo also mentions an AI-native approach in product and engineering but does not establish direct replacement of the laid-off staff. Reuters’ direct page was access-blocked during verification; the count relies on its accessible Business Day syndication, with the primary memo independently verifying the stated rationale.",
+        "sources": [
+            {
+                "name": "Business Insider: The next chapter of Business Insider — Christian Baesler",
+                "url": "https://www.businessinsider.com/the-next-chapter-of-business-insider",
+                "type": "primary",
+                "publishedDate": "2026-12-02"
+            },
+            {
+                "name": "Reuters via Business Day: Business Insider to cut 25% of staff as AI reshapes web traffic",
+                "url": "https://www.businessday.co.za/world/international-companies/2026-12-02-business-insider-to-cut-25-of-staff-as-ai-reshapes-web-traffic/",
+                "type": "reputable_reporting",
+                "publishedDate": "2026-12-02"
+            },
+            {
+                "name": "Talking Biz News: Business Insider layoffs — leadership memos",
+                "url": "https://talkingbiznews.com/highlighted-news/business-insider-layoffs-here-are-the-memos/",
+                "type": "reputable_reporting",
+                "publishedDate": "2026-12-02"
+            }
+        ],
+        "createdAt": "2026-12-03T17:41:30.722Z",
+        "updatedAt": "2026-12-03T17:41:30.722Z"
+    },
+    {
         "id": "asr-nederland-2026-12-01",
         "company": "ASR Nederland",
         "industry": "Finance",
