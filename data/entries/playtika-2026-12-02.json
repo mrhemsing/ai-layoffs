@@ -1,0 +1,42 @@
+{
+    "id": "playtika-2026-12-02",
+    "company": "Playtika",
+    "industry": "Technology",
+    "geography": "Global",
+    "eventDate": "2026-12-02",
+    "layoffsCount": 375,
+    "status": "verified",
+    "aiRelevance": "explicit_ai_cited",
+    "sourceQuality": "primary",
+    "summary": "Playtika announced plans to cut approximately 15% of its workforce, estimated by CTech at about 375 employees; the company did not disclose an exact headcount. CEO Robert Antokol explicitly cited both mature AI tools and agents enabling smaller, more autonomous teams and challenging revenue across much of its games portfolio. This is a company-stated, mixed-cause reduction, not evidence that all affected jobs were directly replaced by AI. The company expects substantial completion by the end of 2026, subject to local law.",
+    "evidenceQuote": "AI tools and agents have matured and are reshaping how we operate. Almost every employee is using AI daily.",
+    "notes": "The December 2 SEC Form 8-K confirms approximately 15% of current employees, approximately $15 million in expected restructuring costs, and expected substantial completion by year-end 2026. Exhibit 99.1 contains Antokol's employee memo, which explicitly says the decision is for both AI-driven operating changes and financial-performance reasons. layoffsCount=375 records CTech's approximate journalistic estimate, not an exact company count or an AI-only subset. Other reporting, including The Next Web citing Globes, estimated more than 400; absolute estimates therefore vary, while the official percentage is approximately 15%. This is a separate December round, not the January 2026 reduction of approximately 500 employees. Global describes the company-wide plan across jurisdictions; the filing identifies the principal executive offices in Israel but does not provide a geographic breakdown. Verified status refers to the announcement, not completed departures.",
+    "sources": [
+        {
+            "name": "Playtika: SEC Form 8-K, December 2, 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1828016/000182801626000059/pltk-20261202.htm",
+            "type": "primary",
+            "publishedDate": "2026-12-02"
+        },
+        {
+            "name": "Playtika: CEO employee memo, Exhibit 99.1",
+            "url": "https://www.sec.gov/Archives/edgar/data/1828016/000182801626000059/ceomemo.htm",
+            "type": "primary",
+            "publishedDate": "2026-12-02"
+        },
+        {
+            "name": "CTech: Playtika to cut another 15% of workforce as AI reshapes operations",
+            "url": "https://www.calcalistech.com/ctechnews/article/jvh0ft127",
+            "type": "reputable_reporting",
+            "publishedDate": "2026-12-02"
+        },
+        {
+            "name": "The Next Web: Playtika cuts 15% of staff again, as its CEO points to AI agents",
+            "url": "https://thenextweb.com/news/playtika-layoffs-15-percent-ai-agents-antokol",
+            "type": "reputable_reporting",
+            "publishedDate": "2026-12-02"
+        }
+    ],
+    "updatedAt": "2026-12-04T17:18:39.683Z",
+    "createdAt": "2026-12-04T17:18:39.683Z"
+}

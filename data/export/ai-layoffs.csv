@@ -1,4 +1,6 @@
 company,eventDate,layoffsCount,industry,geography,aiRelevance,status,sourceQuality,primary source URL,reductionType
+Playtika,2026-12-02,375,Technology,Global,explicit_ai_cited,verified,primary,https://www.sec.gov/Archives/edgar/data/1828016/000182801626000059/pltk-20261202.htm,
+Spinny,2026-12-02,50,Technology,India,explicit_ai_cited,verified,reputable_reporting,https://economictimes.indiatimes.com/tech/startups/ipo-bound-spinny-lays-off-50-60-people-from-tech-team-as-ai-adoption-rises-sources/articleshow/136377772.cms,
 Business Insider,2026-12-02,,Media,"US, UK",explicit_ai_cited,verified,primary,https://www.businessinsider.com/the-next-chapter-of-business-insider,
 ASR Nederland,2026-12-01,1000,Finance,Netherlands,explicit_ai_cited,verified,primary,https://www.asrnl.com/news-and-press/press/asr-presents-evolution-strategy,natural_attrition
 Swiggy (Instamart),2026-11-27,340,Technology,India,ai_adjacent_restructuring,verified,reputable_reporting,https://economictimes.indiatimes.com/tech/technology/swiggy-instamart-to-lay-off-340-employees-as-part-of-restructuring-exercise/articleshow/136211121.cms,

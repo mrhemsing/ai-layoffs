@@ -1,0 +1,30 @@
+{
+    "id": "spinny-2026-12-02",
+    "company": "Spinny",
+    "industry": "Technology",
+    "geography": "India",
+    "eventDate": "2026-12-02",
+    "layoffsCount": 50,
+    "status": "verified",
+    "aiRelevance": "explicit_ai_cited",
+    "sourceQuality": "reputable_reporting",
+    "summary": "The Economic Times reported that Spinny laid off approximately 50–60 employees from its 225-person technology and engineering organization. A company spokesperson confirmed the layoffs and explicitly said AI had changed how Spinny builds software, requiring a smaller team. The affected headcount, team size and claim that AI generates nearly 90% of its code come from journalistic sources, not a company-published numerical disclosure. The tracker uses 50, the lower end of the reported range, in aggregate counts.",
+    "evidenceQuote": "AI has changed how we build software, and the team we need for the work ahead is smaller. As a result, some of our colleagues from the technology team are leaving the company.",
+    "notes": "December 2 is the original ET reporting date, not a verified date for every employee's departure. ET's December 3 ePaper edition supplies accessible full text of the spokesperson's statement. The spokesperson confirms the reorganization, AI rationale and departures; ET attributes the 50–60 affected employees, 225-person technology and engineering workforce and nearly 90% AI-generated-code claim to people familiar with the matter. layoffsCount=50 is a conservative lower bound for the reported range, not an exact or company-confirmed total. The 225-person denominator is the technology and engineering organization, not Spinny's entire workforce. The AI-generated-code percentage is source-reported and not independently audited. This is company-stated AI-linked team reduction, not proof of one-for-one replacement of each affected employee. Spinny is based in Gurugram, India, and was preparing for an IPO when the cuts were reported.",
+    "sources": [
+        {
+            "name": "The Economic Times: IPO-bound Spinny lays off 50-60 people from tech team as AI adoption rises: sources",
+            "url": "https://economictimes.indiatimes.com/tech/startups/ipo-bound-spinny-lays-off-50-60-people-from-tech-team-as-ai-adoption-rises-sources/articleshow/136377772.cms",
+            "type": "reputable_reporting",
+            "publishedDate": "2026-12-02"
+        },
+        {
+            "name": "The Economic Times ePaper: Spinny Cuts 50-60 Tech Jobs as AI Use Rises",
+            "url": "https://economictimes.indiatimes.com/epaper/delhicapital/2026/dec/03/economy-companies/spinny-cuts-50-60-tech-jobs-as-ai-use-rises/articleshow/136391455.cms",
+            "type": "reputable_reporting",
+            "publishedDate": "2026-12-03"
+        }
+    ],
+    "updatedAt": "2026-12-04T17:18:39.684Z",
+    "createdAt": "2026-12-04T17:18:39.684Z"
+}

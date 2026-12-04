@@ -4,7 +4,21 @@
     <title>Replaced by AI Layoff Tracker</title>
     <link>https://www.replacedbyai.app/</link>
     <description>Recent sourced AI layoff tracker entries.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Playtika AI layoffs, December 2, 2026</title>
+      <link>https://www.replacedbyai.app/company/playtika/</link>
+      <guid>https://www.replacedbyai.app/company/playtika/#playtika-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Playtika: 375 layoffs. Explicit AI cited. Playtika announced plans to cut approximately 15% of its workforce, estimated by CTech at about 375 employees; the company did not disclose an exact headcount. CEO Robert Antokol explicitly cited both mature AI tools and agents enabling smaller, more autonomous teams and challenging revenue across much of its games portfolio. This is a company-stated, mixed-cause reduction, not evidence that all affected jobs were directly replaced by AI. The company expects substantial completion by the end of 2026, subject to local law.</description>
+    </item>
+    <item>
+      <title>Spinny AI layoffs, December 2, 2026</title>
+      <link>https://www.replacedbyai.app/company/spinny/</link>
+      <guid>https://www.replacedbyai.app/company/spinny/#spinny-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Spinny: 50 layoffs. Explicit AI cited. The Economic Times reported that Spinny laid off approximately 50–60 employees from its 225-person technology and engineering organization. A company spokesperson confirmed the layoffs and explicitly said AI had changed how Spinny builds software, requiring a smaller team. The affected headcount, team size and claim that AI generates nearly 90% of its code come from journalistic sources, not a company-published numerical disclosure. The tracker uses 50, the lower end of the reported range, in aggregate counts.</description>
+    </item>
     <item>
       <title>Business Insider AI layoffs, December 2, 2026</title>
       <link>https://www.replacedbyai.app/company/business-insider/</link>
@@ -130,20 +144,6 @@
       <guid>https://www.replacedbyai.app/company/natwest/#natwest-2026-10-30</guid>
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
       <description>NatWest: – layoffs. AI-adjacent restructuring. NatWest disclosed a net headcount decrease of around 1,000 full-time equivalents in Q3 2026 and a 1,400-FTE year-to-date reduction excluding the Evelyn Partners acquisition. Including roughly 2,200 acquired FTEs, total headcount rose by about 800 year-to-date. CEO Paul Thwaite acknowledged that AI is changing some roles, alongside broader transformation and changes in the business portfolio. These are net workforce movements, not a disclosed gross layoff count or 1,000 confirmed AI replacements; the AI-only share is unknown.</description>
-    </item>
-    <item>
-      <title>ING AI layoffs, October 29, 2026</title>
-      <link>https://www.replacedbyai.app/company/ing/</link>
-      <guid>https://www.replacedbyai.app/company/ing/#ing-2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <description>ING: 400 layoffs. AI-adjacent restructuring. ING announced around 400 planned redundancies globally as it restructures Wholesale Banking, with organizational changes effective March 1, 2027. The formal announcement emphasizes simplification and a new client-service model, with around EUR 75 million in annual savings fully effective from 2028. CEO Steven van Rijswijk separately acknowledged AI as part of ING&apos;s efficiency and growth strategy in a Dow Jones interview. AI is not established as the sole or direct cause of these cuts; these are planned redundancies, not 400 confirmed AI replacements or completed departures.</description>
-    </item>
-    <item>
-      <title>Skydance AI layoffs, October 26, 2026</title>
-      <link>https://www.replacedbyai.app/company/skydance/</link>
-      <guid>https://www.replacedbyai.app/company/skydance/#skydance-2026-10-26</guid>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Skydance: – layoffs. AI-adjacent restructuring. Skydance offered eligible employees a one-time voluntary buyout following its Warner Bros. Discovery acquisition. Eligibility numbers and final departures are undisclosed; this is a voluntary separation program, not confirmed compulsory layoffs. Reuters reported merger-related cost and debt pressures. The Wall Street Journal placed the buyouts within broader pressure to shrink headcount while investing in AI. That AI connection is journalist-inferred, not company-stated: Skydance did not identify AI as the direct cause.</description>
     </item>
   </channel>
 </rss>
