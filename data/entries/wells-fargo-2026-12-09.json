@@ -1,0 +1,30 @@
+{
+    "id": "wells-fargo-2026-12-09",
+    "company": "Wells Fargo",
+    "industry": "Finance",
+    "geography": "United States",
+    "eventDate": "2026-12-09",
+    "layoffsCount": null,
+    "status": "verified",
+    "aiRelevance": "ai_adjacent_restructuring",
+    "sourceQuality": "reputable_reporting",
+    "summary": "CEO Charlie Scharf signaled further efficiency-related job cuts and fourth-quarter severance costs while describing significant returns from AI in call centers, credit-memo preparation, banker analytics, coding and testing. No company-wide reduction total was disclosed. The San Francisco Chronicle separately reported at least 86 Iowa employees scheduled to leave December 26, but said it was unclear whether those departures belonged to the cuts Scharf discussed. Wells Fargo did not expressly attribute those 86 jobs to AI. This is a mixed, journalist-linked AI-adjacent case, not confirmed direct AI replacement.",
+    "evidenceQuote": "And then the AI story is just another layer on top of that",
+    "notes": "December 9, 2026 is the date of Scharf’s Goldman Sachs Financial Services Conference remarks and the Chronicle report, not a completed-layoff date. The Chronicle quotes Scharf on likely fourth-quarter severance and continued efficiency opportunities, alongside AI returns; it also reports CFO Mike Santomassimo’s earlier statement that broader AI use could lead to fewer workers. These company statements establish AI efficiency and prospective staffing implications, not AI causation for a specific layoff batch. The 86 West Des Moines employees are a separately reported WARN-based group scheduled for December 26; the Chronicle explicitly says their relationship to Scharf’s latest remarks is unclear. layoffsCount remains null: neither the company-wide total nor an AI-attributable subset is disclosed, and the 86 are not added to tracker totals. Historical net workforce declines are not treated as gross layoffs or AI job losses. Verified status refers to the sourced remarks and reporting, not completed departures or proven AI replacement. The official Wells Fargo events page confirms the speaker and conference date only. The record relies on the full Chronicle article and official conference listing; Reuters search excerpts and an unrendered syndication page were not used as independently verified evidence.",
+    "sources": [
+        {
+            "name": "San Francisco Chronicle: Wells Fargo signals job cuts after Christmas as CEO touts AI efficiency",
+            "url": "https://www.sfchronicle.com/bayarea/article/wells-fargo-layoffs-christmas-22573491.php",
+            "type": "reputable_reporting",
+            "publishedDate": "2026-12-09"
+        },
+        {
+            "name": "Wells Fargo: Goldman Sachs Financial Services Conference 2026 listing",
+            "url": "https://www.wellsfargo.com/about/investor-relations/events/",
+            "type": "primary",
+            "publishedDate": "2026-12-09"
+        }
+    ],
+    "createdAt": "2026-12-10T17:03:09.440774Z",
+    "updatedAt": "2026-12-10T17:03:09.440774Z"
+}
